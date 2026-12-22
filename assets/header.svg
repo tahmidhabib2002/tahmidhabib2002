@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-label="Tahmid Habib Chowdhury Saad, web developer and clinic operations">
+  <rect width="1200" height="300" rx="16" fill="#0b2545"/>
+  <rect x="64" y="76" width="6" height="148" rx="3" fill="#2dd4bf"/>
+  <g font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif">
+    <text x="98" y="122" font-size="50" font-weight="700" fill="#ffffff">Tahmid Habib Chowdhury Saad</text>
+    <text x="98" y="170" font-size="27" fill="#c7d5e8">Web developer and clinic operations</text>
+    <text x="98" y="216" font-size="21" fill="#2dd4bf">I build the software dental clinics run on. Dhaka, Bangladesh</text>
+  </g>
+  <path d="M1040 92c-15-12-46-9-51 19-4 24 8 37 12 58 4 20 7 43 17 43 12 0 9-38 22-38s10 38 22 38c10 0 13-23 17-43 4-21 16-34 12-58-5-28-36-31-51-19z" fill="none" stroke="#2dd4bf" stroke-width="5" stroke-linejoin="round"/>
+</svg>
