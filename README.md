@@ -85,7 +85,7 @@ The application code is private. [Visit tdent.site](https://tdent.site) for the 
 | Frontend | HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS, Three.js |
 | Backend | Node.js, Express, REST APIs |
 | Data | MySQL / MariaDB, MongoDB, Supabase, Prisma |
-| Hosting | cPanel, GitHub Pages, Vercel, Firebase Hosting |
+| Hosting | cPanel, GitHub Pages, Vercel, Render, Firebase Hosting |
 | AI tools | Claude, ChatGPT |
 
 ## Work with me
